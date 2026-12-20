@@ -1,0 +1,25 @@
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Local secrets, kubeconfigs & tokens
+*.pem
+*.key
+*.crt
+*.conf
+kubeconfig
+admin.conf
+join-command.txt
+tokens.txt
+.env
+.env.*
+
+# Logs & temporary archives
+*.log
+*.tmp
+*.bak
+*.zip
+*.tar.gz
