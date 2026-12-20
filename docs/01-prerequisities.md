@@ -7,7 +7,7 @@ Before setting up the Kubernetes cluster, prepare every node (control plane and 
 Give each node a unique hostname so it is easy to identify in the cluster.
 
 ```bash
-hostnamectl set-hostname <node-name>
+- hostnamectl set-hostname <node-name>
 ```
 
 ## 2. Disable SELinux
@@ -26,7 +26,7 @@ Kubernetes works best with swap disabled so memory usage stays predictable.
 ```bash
 - swapoff -a
 - sed -i '/\sswap\s/s/^/#/' /etc/fstab
-swapon --show
+- swapon --show
 ```
 
 ## 4. Load Kernel Modules
