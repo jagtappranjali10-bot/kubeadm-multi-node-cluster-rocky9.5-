@@ -11,8 +11,15 @@ Hands-on notes and guides for bootstrapping a multi-node Kubernetes cluster with
 
 ## How This Repo Is Organized
 - `docs/` — Step-by-step manual runbooks (`01` to `07`)
+
 - `scripts/` — Helper setup script(s) for common node prep (optional reference/reuse; cluster setup itself was done manually)
+```bash
+chmod +x scripts/common-setup.sh
+sudo ./scripts/common-setup.sh
+```
+
 - `manifests/` — Optional reference manifest(s) (not required to follow the `kubectl` command flow in `06-nginx-deployment.md`)
+
 - `assets/` — Redacted screenshots/diagrams (if added)
 
 ```text
