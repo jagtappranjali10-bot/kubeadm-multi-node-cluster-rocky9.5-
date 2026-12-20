@@ -10,9 +10,9 @@ Hands-on notes and guides for bootstrapping a multi-node Kubernetes cluster with
 - Sample Workload: NGINX deployed using `kubectl create deployment` and exposed via NodePort / `port-forward`
 
 ## How This Repo Is Organized
-- `docs/` — Step-by-step manual runbooks (`01` to `08`)
+- `docs/` — Step-by-step manual runbooks (`01` to `07`)
 - `scripts/` — Helper setup script(s) for common node prep (optional reference/reuse; cluster setup itself was done manually)
-- `manifests/` — Optional reference manifest(s) (not required to follow the `kubectl` command flow in `07-nginx-deployment.md`)
+- `manifests/` — Optional reference manifest(s) (not required to follow the `kubectl` command flow in `06-nginx-deployment.md`)
 - `assets/` — Redacted screenshots/diagrams (if added)
 
 ```text
