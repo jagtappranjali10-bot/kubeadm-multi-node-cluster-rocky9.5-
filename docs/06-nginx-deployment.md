@@ -48,11 +48,11 @@ in your browser.
 - kubectl get nodes -o wide
 ```
 
-**Expected output**:
-|NAME  |          STATUS |  ROLES      |     AGE  | VERSION  |  INTERNAL-IP    |  OS-IMAGE |                  CONTAINER-RUNTIME|
-|<control-plane-node> |  Ready   | control-plane  | 32m  | v1.36.0   | <MASTER_IP>      Rocky Linux 9.7     |      containerd://2.2.3|
-|<worker-node-01>   |    Ready   | <none>    |      15m   |v1.36.0   | <WORKER_IP_1>  |  Rocky Linux 9.7    |       containerd://2.2.3|
-|<worker-node-02>    |   Ready  |  <none>   |       19h |  v1.36.0  |  <WORKER_IP_2>   | Rocky Linux 9.7     |      containerd://2.2.3|
-|<worker-node-03>    |   Ready  |  <none>   |       17h |  v1.36.0   | <WORKER_IP_3>   | Rocky Linux 9.7     |      containerd://2.2.3|
+**Expected output:**
 
-
+| NAME | STATUS | ROLES | AGE | VERSION | INTERNAL-IP | OS-IMAGE | CONTAINER-RUNTIME |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `<control-plane-node>` | Ready | control-plane | 32m | v1.36.0 | `<MASTER_IP>` | Rocky Linux 9.7 | containerd://2.2.3 |
+| `<worker-node-01>` | Ready | `<none>` | 15m | v1.36.0 | `<WORKER_IP_1>` | Rocky Linux 9.7 | containerd://2.2.3 |
+| `<worker-node-02>` | Ready | `<none>` | 19h | v1.36.0 | `<WORKER_IP_2>` | Rocky Linux 9.7 | containerd://2.2.3 |
+| `<worker-node-03>` | Ready | `<none>` | 17h | v1.36.0 | `<WORKER_IP_3>` | Rocky Linux 9.7 | containerd://2.2.3 |
