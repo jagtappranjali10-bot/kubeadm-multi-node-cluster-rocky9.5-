@@ -65,14 +65,14 @@ Confirm all kube-system pods are Running (1/1) and the node is Ready:
 
 ### Control Plane & Add-on Pods (Master):
 
- * kube-apiserver — Front-end API server that validates and processes all kubectl and cluster requests.
- * etcd — Distributed key-value store that holds all cluster state and configuration data.
- * kube-scheduler — Watches newly created pods and assigns them to a healthy node.
- * kube-controller-manager — Runs background control loops (node health, replica counts, endpoints) to maintain desired cluster state.
- * kube-proxy — Maintains network rules on nodes so Services can route traffic to Pods.
- * coredns — Cluster DNS server that resolves Service names to ClusterIPs inside the cluster.
+ * **kube-apiserver** — Front-end API server that validates and processes all kubectl and cluster requests.
+ * **etcd** — Distributed key-value store that holds all cluster state and configuration data.
+ * **kube-scheduler** — Watches newly created pods and assigns them to a healthy node.
+ * **kube-controller-manager** — Runs background control loops (node health, replica counts, endpoints) to maintain desired cluster state.
+ * **kube-proxy** — Maintains network rules on nodes so Services can route traffic to Pods.
+ * **coredns** — Cluster DNS server that resolves Service names to ClusterIPs inside the cluster.
 
 ### Calico CNI Pods (Added After CNI Apply):
 
- * calico-node — DaemonSet pod running on every node to handle Pod IP routing and enforce network policies.
- * calico-kube-controllers — Watches Kubernetes API resources and syncs network policy and IPAM state for Calico.
+ * **calico-node** — DaemonSet pod running on every node to handle Pod IP routing and enforce network policies.
+ * **calico-kube-controllers** — Watches Kubernetes API resources and syncs network policy and IPAM state for Calico.
